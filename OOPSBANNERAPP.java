@@ -1,6 +1,13 @@
 public class OOPSBANNERAPP { 
     public static void main(String[] args)
 
-    { System.out.print("OOPS");
+    { 
+         System.out.println("   ***   " + " " + "   ***  "  + " " + "******    " + "   *****  ");
+        System.out.println(" **   ** " + " " + "**  **  "  + " " + "**    **  " + " **       ");
+        System.out.println("**     **" + " " + "**    **"  + " " + "**     ** " + "**        ");
+        System.out.println("**     **" + " " + "**    **"  + " " + "**   **   " + "  *****   ");
+        System.out.println("**     **" + " " + "**    **"  + " " + "******    " + "      **  ");
+        System.out.println(" **   ** " + " " + " **  ** "  + " " + "**        " + " **   **  ");
+        System.out.println("  ***    " + " " + "  ***   "  + " " + "**        " + "  *****   ");
     }
     }
